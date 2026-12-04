@@ -57,6 +57,19 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 
+## 🌐 Live Projects
+
+> ### **Sevatwa** — Healthcare & Telemedicine Web Platform
+>
+> Official web platform for **Sevatwa Clinic**, supporting online consultations, appointment bookings, and patient health resources.
+>
+> [![Visit Live Site](https://img.shields.io/badge/Live_Site-sevatwa.in-00eaff?style=flat-square&logo=googlechrome&logoColor=0d1117)](https://sevatwa.in)
+> ![Status](https://img.shields.io/badge/Status-Live_in_Production-161b22?style=flat-square&labelColor=2ea043)
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
+
 ## 🛠️ Languages, Frameworks & Tools
 
 <div align="center">
