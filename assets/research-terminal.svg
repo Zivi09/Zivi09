@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 270" width="460" height="270" role="img" aria-label="Ziven Pereira Research Terminal">
+  <defs>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00eaff">
+        <animate attributeName="stop-color" values="#00eaff;#ff004c;#00eaff" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#7b2cbf">
+        <animate attributeName="stop-color" values="#7b2cbf;#00eaff;#7b2cbf" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#ff004c">
+        <animate attributeName="stop-color" values="#ff004c;#00eaff;#ff004c" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00eaff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00eaff" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#00eaff" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="456" height="266" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+    .cmd { fill: #00eaff; font-size: 12.5px; font-weight: 700; }
+    .prompt { fill: #ff004c; font-size: 12.5px; font-weight: 700; }
+    .out { fill: #d0d7de; font-size: 12px; }
+    .accent { fill: #7ee787; font-size: 12px; }
+    .highlight { fill: #ffd166; font-size: 12px; }
+    .title { fill: #8b949e; font-size: 11.5px; font-weight: 600; }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; r: 4; }
+      50% { opacity: 0.4; r: 5.5; }
+    }
+    @keyframes scanMove {
+      0% { transform: translateY(-60px); }
+      100% { transform: translateY(280px); }
+    }
+    @keyframes fadeRow {
+      0%, 100% { opacity: 0.88; }
+      50% { opacity: 1; }
+    }
+
+    .cursor { animation: blink 1s infinite; fill: #00eaff; }
+    .status-dot { animation: pulseDot 2s ease-in-out infinite; fill: #00ff9d; }
+    .scan-beam { animation: scanMove 4.5s linear infinite; }
+    .glow-row { animation: fadeRow 3s ease-in-out infinite; }
+  </style>
+
+  <!-- Outer Card -->
+  <rect x="2" y="2" width="456" height="266" rx="14" ry="14" fill="#0d1117" stroke="url(#borderGrad)" stroke-width="2" />
+
+  <!-- Subtle Grid + Scanline inside clip -->
+  <g clip-path="url(#cardClip)">
+    <path d="M0 70 H460 M0 120 H460 M0 170 H460 M0 220 H460 M115 40 V270 M230 40 V270 M345 40 V270" stroke="#161b22" stroke-width="1" />
+    <rect class="scan-beam" x="0" y="0" width="460" height="55" fill="url(#scanGrad)" />
+  </g>
+
+  <!-- Terminal Header Bar -->
+  <path d="M2 16 Q2 2 16 2 H444 Q458 2 458 16 V36 H2 Z" fill="#161b22" />
+  <line x1="2" y1="36" x2="458" y2="36" stroke="#21262d" stroke-width="1" />
+
+  <circle cx="22" cy="19" r="5.5" fill="#ff5f56" />
+  <circle cx="40" cy="19" r="5.5" fill="#ffbd2e" />
+  <circle cx="58" cy="19" r="5.5" fill="#27c93f" />
+
+  <text x="230" y="23" text-anchor="middle" class="mono title">ziven@ai-research:~</text>
+
+  <!-- Live Status Pill -->
+  <circle cx="386" cy="19" r="4" class="status-dot" />
+  <text x="396" y="23" class="mono" fill="#00ff9d" font-size="10.5" font-weight="700">ONLINE</text>
+
+  <!-- Terminal Lines -->
+  <g class="mono">
+    <text x="20" y="64" class="prompt">❯</text>
+    <text x="34" y="64" class="cmd">whoami --role</text>
+    <text x="20" y="84" class="out">Ziven Pereira • <tspan fill="#00eaff">AI Architect</tspan> &amp; <tspan fill="#ff004c">Researcher</tspan></text>
+
+    <text x="20" y="114" class="prompt">❯</text>
+    <text x="34" y="114" class="cmd">cat current_focus.yml</text>
+    <text x="20" y="134" class="accent">working_on: <tspan class="out">AI / NLP &amp; SLM Research</tspan></text>
+    <text x="20" y="152" class="accent">learning:   <tspan class="out">AWS, Cloud Architecture, Agentic AI</tspan></text>
+
+    <text x="20" y="182" class="prompt">❯</text>
+    <text x="34" y="182" class="cmd">pub --latest</text>
+    <text x="20" y="202" class="highlight glow-row">IJAIR Vol. 13, Issue 1 (2026) • pp. 249–263</text>
+    <text x="20" y="219" class="out" fill="#8b949e">BERT + Fine-Tuned SLM Stealth Screening</text>
+
+    <text x="20" y="248" class="prompt">❯</text>
+    <text x="34" y="248" class="cmd">echo "$MOTTO"</text>
+    <text x="140" y="248" class="out" font-style="italic">"Build what you imagine."</text>
+    <rect x="330" y="236" width="8" height="14" rx="1" class="cursor" />
+  </g>
+</svg>
