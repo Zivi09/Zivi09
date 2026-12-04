@@ -61,22 +61,35 @@
 
 <div align="center">
 
-| Category | Stack |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=py,js,ts,java,c,cpp,html,css,bash" height="38" alt="Languages" /> |
-| **AI, ML & Backend** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,fastapi,flask,react,nodejs,tailwind" height="38" alt="AI and Web Frameworks" /> |
-| **Cloud, DB & Tools** | <img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github,mysql,postgres,mongodb,sqlite,figma,vscode,postman,latex" height="38" alt="Cloud, Databases and Tools" /> |
-
+**Languages**
 <br/>
+<img src="https://skillicons.dev/icons?i=py,ts,js,java,kotlin,c,cpp,html,css,bash" alt="Languages" />
 
-**Research, Data & Database Ecosystem**
+<br/><br/>
+
+**AI, ML, Web & Mobile**
+<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,react,nodejs,tailwind,fastapi,flask,androidstudio" alt="AI, ML, Web and Mobile" />
+
+<br/><br/>
+
+**Cloud, Databases & DevTools**
+<br/>
+<img src="https://skillicons.dev/icons?i=aws,supabase,mongodb,postgres,mysql,sqlite,docker,linux,git,github,vscode,figma,postman,latex&perline=7" alt="Cloud, Databases and DevTools" />
+
+<br/><br/>
+
+**Data Science, Mobile & Cloud Ecosystem**
+<br/>
 
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face_/_BERT-161b22?style=flat-square&logo=huggingface&logoColor=FFD21E)
 ![Pandas](https://img.shields.io/badge/Pandas-161b22?style=flat-square&logo=pandas&logoColor=00eaff)
 ![NumPy](https://img.shields.io/badge/NumPy-161b22?style=flat-square&logo=numpy&logoColor=4DABCF)
+![Seaborn](https://img.shields.io/badge/Seaborn-161b22?style=flat-square&logo=python&logoColor=00eaff)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-161b22?style=flat-square&logo=python&logoColor=ff2a6d)
 ![Jupyter](https://img.shields.io/badge/Jupyter-161b22?style=flat-square&logo=jupyter&logoColor=F37626)
-![Seaborn](https://img.shields.io/badge/Data_Viz-Seaborn-161b22?style=flat-square&labelColor=0e75b6)
-![Matplotlib](https://img.shields.io/badge/Plotting-Matplotlib-161b22?style=flat-square&labelColor=ff2a6d)
+![Expo](https://img.shields.io/badge/Expo-161b22?style=flat-square&logo=expo&logoColor=ffffff)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-161b22?style=flat-square&logo=cloudinary&logoColor=3448C5)
 ![Oracle](https://img.shields.io/badge/DB-Oracle-161b22?style=flat-square&labelColor=F80000)
 
 </div>
