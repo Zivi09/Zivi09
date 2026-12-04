@@ -33,7 +33,7 @@
 - 🔭 Currently working on **Research** — NLP, **BERT**, and **Fine-Tuned Small Language Models (SLMs)**
 - 📄 Published researcher in **IJAIR (Vol. 13, Issue 1, 2026)** on stealth conversational screening
 - 🌱 Currently learning **AWS, Cloud Architecture, & Agentic AI**
-- 🛠️ Building end-to-end ML pipelines, AI developer tools, and full-stack systems
+- 🛠️ Building end-to-end ML pipelines, AI tools, and full-stack **web & mobile apps** (React, Node.js, Supabase, Kotlin, Expo)
 - 📫 Reach me at **[pereirazivencs232417@gmail.com](mailto:pereirazivencs232417@gmail.com)**
 
 <br clear="right"/>
