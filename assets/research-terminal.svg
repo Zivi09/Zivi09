@@ -1,102 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 270" width="460" height="270" role="img" aria-label="Ziven Pereira Research Terminal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 250" width="460" height="250" role="img" aria-label="AI Research Pipeline Architecture">
   <defs>
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00eaff">
-        <animate attributeName="stop-color" values="#00eaff;#ff004c;#00eaff" dur="6s" repeatCount="indefinite" />
-      </stop>
-      <stop offset="50%" stop-color="#7b2cbf">
-        <animate attributeName="stop-color" values="#7b2cbf;#00eaff;#7b2cbf" dur="6s" repeatCount="indefinite" />
-      </stop>
-      <stop offset="100%" stop-color="#ff004c">
-        <animate attributeName="stop-color" values="#ff004c;#00eaff;#ff004c" dur="6s" repeatCount="indefinite" />
-      </stop>
+    <linearGradient id="cardStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00eaff" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#21262d" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#ff2a6d" stop-opacity="0.55" />
     </linearGradient>
 
-    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#00eaff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#00eaff" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#00eaff" stop-opacity="0" />
-    </linearGradient>
+    <pattern id="smallGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#161b22" stroke-width="1" />
+    </pattern>
 
-    <clipPath id="cardClip">
-      <rect x="2" y="2" width="456" height="266" rx="14" ry="14" />
+    <clipPath id="clipBox">
+      <rect x="1.5" y="1.5" width="457" height="247" rx="12" ry="12" />
     </clipPath>
   </defs>
 
   <style>
-    .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
-    .cmd { fill: #00eaff; font-size: 12.5px; font-weight: 700; }
-    .prompt { fill: #ff004c; font-size: 12.5px; font-weight: 700; }
-    .out { fill: #d0d7de; font-size: 12px; }
-    .accent { fill: #7ee787; font-size: 12px; }
-    .highlight { fill: #ffd166; font-size: 12px; }
-    .title { fill: #8b949e; font-size: 11.5px; font-weight: 600; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; }
 
-    @keyframes blink {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
+    @keyframes dashMove {
+      to { stroke-dashoffset: -28; }
     }
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; r: 4; }
-      50% { opacity: 0.4; r: 5.5; }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
     }
-    @keyframes scanMove {
-      0% { transform: translateY(-60px); }
-      100% { transform: translateY(280px); }
+    @keyframes barWave1 {
+      0%, 100% { height: 10px; y: 12; }
+      50% { height: 22px; y: 6; }
     }
-    @keyframes fadeRow {
-      0%, 100% { opacity: 0.88; }
-      50% { opacity: 1; }
+    @keyframes barWave2 {
+      0%, 100% { height: 18px; y: 8; }
+      50% { height: 8px; y: 13; }
+    }
+    @keyframes barWave3 {
+      0%, 100% { height: 12px; y: 11; }
+      50% { height: 24px; y: 5; }
     }
 
-    .cursor { animation: blink 1s infinite; fill: #00eaff; }
-    .status-dot { animation: pulseDot 2s ease-in-out infinite; fill: #00ff9d; }
-    .scan-beam { animation: scanMove 4.5s linear infinite; }
-    .glow-row { animation: fadeRow 3s ease-in-out infinite; }
+    .pipe-flow {
+      stroke-dasharray: 6 8;
+      animation: dashMove 1.4s linear infinite;
+    }
+    .live-dot { animation: dotPulse 2s ease-in-out infinite; }
+    .w1 { animation: barWave1 1.4s ease-in-out infinite; }
+    .w2 { animation: barWave2 1.4s ease-in-out 0.25s infinite; }
+    .w3 { animation: barWave3 1.4s ease-in-out 0.5s infinite; }
   </style>
 
-  <!-- Outer Card -->
-  <rect x="2" y="2" width="456" height="266" rx="14" ry="14" fill="#0d1117" stroke="url(#borderGrad)" stroke-width="2" />
-
-  <!-- Subtle Grid + Scanline inside clip -->
-  <g clip-path="url(#cardClip)">
-    <path d="M0 70 H460 M0 120 H460 M0 170 H460 M0 220 H460 M115 40 V270 M230 40 V270 M345 40 V270" stroke="#161b22" stroke-width="1" />
-    <rect class="scan-beam" x="0" y="0" width="460" height="55" fill="url(#scanGrad)" />
+  <!-- Card Background -->
+  <rect x="1.5" y="1.5" width="457" height="247" rx="12" ry="12" fill="#0d1117" stroke="url(#cardStroke)" stroke-width="1.3" />
+  <g clip-path="url(#clipBox)">
+    <rect x="0" y="0" width="460" height="250" fill="url(#smallGrid)" />
   </g>
 
-  <!-- Terminal Header Bar -->
-  <path d="M2 16 Q2 2 16 2 H444 Q458 2 458 16 V36 H2 Z" fill="#161b22" />
+  <!-- Top Header -->
+  <rect x="2" y="2" width="456" height="34" rx="11" fill="#161b22" />
+  <rect x="2" y="24" width="456" height="12" fill="#161b22" />
   <line x1="2" y1="36" x2="458" y2="36" stroke="#21262d" stroke-width="1" />
 
-  <circle cx="22" cy="19" r="5.5" fill="#ff5f56" />
-  <circle cx="40" cy="19" r="5.5" fill="#ffbd2e" />
-  <circle cx="58" cy="19" r="5.5" fill="#27c93f" />
+  <text x="18" y="23" class="mono" fill="#8b949e" font-size="11" font-weight="600">ARCHITECTURE // STEALTH NLP PIPELINE</text>
+  <circle cx="402" cy="19" r="3.5" fill="#00ff9d" class="live-dot" />
+  <text x="411" y="23" class="mono" fill="#00ff9d" font-size="10" font-weight="700">ACTIVE</text>
 
-  <text x="230" y="23" text-anchor="middle" class="mono title">ziven@ai-research:~</text>
-
-  <!-- Live Status Pill -->
-  <circle cx="386" cy="19" r="4" class="status-dot" />
-  <text x="396" y="23" class="mono" fill="#00ff9d" font-size="10.5" font-weight="700">ONLINE</text>
-
-  <!-- Terminal Lines -->
-  <g class="mono">
-    <text x="20" y="64" class="prompt">❯</text>
-    <text x="34" y="64" class="cmd">whoami --role</text>
-    <text x="20" y="84" class="out">Ziven Pereira • <tspan fill="#00eaff">AI Architect</tspan> &amp; <tspan fill="#ff004c">Researcher</tspan></text>
-
-    <text x="20" y="114" class="prompt">❯</text>
-    <text x="34" y="114" class="cmd">cat current_focus.yml</text>
-    <text x="20" y="134" class="accent">working_on: <tspan class="out">AI / NLP &amp; SLM Research</tspan></text>
-    <text x="20" y="152" class="accent">learning:   <tspan class="out">AWS, Cloud Architecture, Agentic AI</tspan></text>
-
-    <text x="20" y="182" class="prompt">❯</text>
-    <text x="34" y="182" class="cmd">pub --latest</text>
-    <text x="20" y="202" class="highlight glow-row">IJAIR Vol. 13, Issue 1 (2026) • pp. 249–263</text>
-    <text x="20" y="219" class="out" fill="#8b949e">BERT + Fine-Tuned SLM Stealth Screening</text>
-
-    <text x="20" y="248" class="prompt">❯</text>
-    <text x="34" y="248" class="cmd">echo "$MOTTO"</text>
-    <text x="140" y="248" class="out" font-style="italic">"Build what you imagine."</text>
-    <rect x="330" y="236" width="8" height="14" rx="1" class="cursor" />
+  <!-- Stage 1: Conversational Input -->
+  <rect x="22" y="54" width="416" height="44" rx="8" fill="#131922" stroke="#263042" stroke-width="1" />
+  <g transform="translate(36, 59)">
+    <rect x="0" y="12" width="3" height="10" rx="1.5" fill="#00eaff" class="w1" />
+    <rect x="6" y="8" width="3" height="18" rx="1.5" fill="#00eaff" class="w2" />
+    <rect x="12" y="11" width="3" height="12" rx="1.5" fill="#ff2a6d" class="w3" />
+    <rect x="18" y="9" width="3" height="16" rx="1.5" fill="#00eaff" class="w1" />
   </g>
+  <text x="72" y="73" class="sans" fill="#f0f6fc" font-size="12.5" font-weight="700">01 · Unobtrusive Dialogue Stream</text>
+  <text x="72" y="89" class="mono" fill="#7d8590" font-size="10.5">Natural conversational context · Zero-friction capture</text>
+
+  <!-- Connector 1 -> 2 (Split) -->
+  <path d="M230 98 V112 M130 112 H330 M130 112 V124 M330 112 V124" fill="none" stroke="#1f2937" stroke-width="1.5" />
+  <path d="M230 98 V112 H130 V124" fill="none" stroke="#00eaff" stroke-width="1.6" class="pipe-flow" />
+  <path d="M230 98 V112 H330 V124" fill="none" stroke="#ff2a6d" stroke-width="1.6" class="pipe-flow" />
+
+  <!-- Stage 2A & 2B: BERT + Fine-Tuned SLM -->
+  <rect x="22" y="124" width="200" height="46" rx="8" fill="#131922" stroke="#00eaff" stroke-opacity="0.45" stroke-width="1" />
+  <text x="36" y="144" class="sans" fill="#00eaff" font-size="12" font-weight="700">02A · BERT Encoder</text>
+  <text x="36" y="160" class="mono" fill="#8b949e" font-size="10">Contextual semantics</text>
+
+  <rect x="238" y="124" width="200" height="46" rx="8" fill="#131922" stroke="#ff2a6d" stroke-opacity="0.45" stroke-width="1" />
+  <text x="252" y="144" class="sans" fill="#ff2a6d" font-size="12" font-weight="700">02B · Fine-Tuned SLM</text>
+  <text x="252" y="160" class="mono" fill="#8b949e" font-size="10">Adaptive dialogue &amp; cues</text>
+
+  <!-- Connector 2 -> 3 (Merge) -->
+  <path d="M130 170 V182 H330 V170 M230 182 V194" fill="none" stroke="#1f2937" stroke-width="1.5" />
+  <path d="M130 170 V182 H230 V194" fill="none" stroke="#00eaff" stroke-width="1.6" class="pipe-flow" />
+  <path d="M330 170 V182 H230 V194" fill="none" stroke="#ff2a6d" stroke-width="1.6" class="pipe-flow" />
+
+  <!-- Stage 3: Output -->
+  <rect x="22" y="194" width="416" height="40" rx="8" fill="#131922" stroke="#2ea043" stroke-opacity="0.55" stroke-width="1" />
+  <circle cx="38" cy="214" r="4" fill="#3fb950" class="live-dot" />
+  <text x="52" y="211" class="sans" fill="#f0f6fc" font-size="12" font-weight="700">03 · Early Mental Health Risk Signal</text>
+  <text x="52" y="226" class="mono" fill="#7ee787" font-size="10">IJAIR Vol. 13 (2026) · Stealth Screening Output</text>
 </svg>
