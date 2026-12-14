@@ -30,7 +30,7 @@
 
 <img align="right" width="440" src="./assets/research-terminal.svg" alt="Animated Stealth NLP Research Pipeline" />
 
-- 🔭 Currently working on **Research** — NLP, **BERT**, and **Fine-Tuned Small Language Models (SLMs)**
+- 🔭 Currently working on **Research****
 - 📄 Published researcher in **IJAIR (Vol. 13, Issue 1, 2026)** on stealth conversational screening
 - 🌱 Currently learning **AWS, Cloud Architecture, & Agentic AI**
 - 🛠️ Building end-to-end ML pipelines, AI tools, and full-stack **web & mobile apps** (React, Node.js, Supabase, Kotlin, Expo)
